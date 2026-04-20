@@ -1,0 +1,11 @@
+9-Clone a github repo modify a file and push the changes code to the repo
+
+git clone (https://github.com/yourusername/sampleproject.git)
+cd sampleproject
+code .
+
+(Updated by Evans)-->modify
+git status
+git add .
+git commit -m "Initial changes"
+git push origin main

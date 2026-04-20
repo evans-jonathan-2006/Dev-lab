@@ -1,0 +1,37 @@
+6-Use Kubectl Commands to create Scale and manage Kubernates resources like pods and deployement
+
+Check Kubernetes Running:
+kubectl version --client
+kubectl get nodes
+
+Create a Pod:
+kubectl run mypod --image=nginx
+kubectl get pods
+
+View Pod Details:
+kubectl describe pod mypod
+
+Delete Pod:
+kubectl delete pod mypod
+
+Create Deployment:
+kubectl create deployment mydeploy --image=nginx
+kubectl get deployments
+kubectl get pods
+
+Scale Deployment:
+kubectl scale deployment mydeploy --replicas=3
+kubectl get pods
+
+Scale Down:
+kubectl scale deployment mydeploy --replicas=1
+
+Expose Deployment as Service:
+kubectl expose deployment mydeploy --type=NodePort --port=80
+kubectl get svc
+
+Update Image:
+kubectl set image deployment/mydeploy nginx=nginx:latest
+
+Delete Deployment:
+kubectl delete deployment mydeploy

@@ -1,0 +1,42 @@
+5-Configure a jenkins piepeline to automate the build and deploy 
+of a dockarized application from the github
+
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/yourusername/JenkinsDockerApp.git
+git push -u origin main
+
+Open Jenkins
+Browser:
+http://localhost:8080
+
+Install Plugins
+Go to:
+Manage Jenkins → Plugins
+
+Create New Pipeline Job
+Click New Item
+Name:
+DockerPipeline
+Select:
+Pipeline
+Click OK.
+
+Configure GitHub Repo:
+In Pipeline job:
+Scroll to Pipeline
+Choose:
+Pipeline script from SCM
+SCM:
+Git
+Repository URL:
+https://github.com/yourusername/JenkinsDockerApp.git
+Branch:
+main
+
+Push again:
+git add .
+git commit -m "Added Jenkinsfile"
+git push

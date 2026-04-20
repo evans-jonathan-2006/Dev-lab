@@ -1,0 +1,25 @@
+7-Create Github action pipeline action to automatically build and push socker image of a python
+
+Push to GitHub:
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/yourusername/PythonDockerAction.git
+git push -u origin main
+
+Add Secrets in GitHub:
+GitHub Repo →
+Settings → Secrets and variables → Actions
+
+Add:
+Secret 1
+DOCKER_USERNAME(Your Docker Hub username)
+Secret 2
+DOCKER_PASSWORD
+
+Trigger Pipeline:
+Make small code change:
+git add .
+git commit -m "update"
+git push

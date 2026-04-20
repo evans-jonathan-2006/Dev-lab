@@ -1,0 +1,20 @@
+4-Create a CI/CD pipleline using github action to build and push a docker image of a python app 
+to a docker hub
+
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/yourusername/PythonCICD.git
+git push -u origin main
+
+
+Add GitHub Secrets:
+DOCKER_USERNAME
+DOCKER_PASSWORD
+
+Trigger Pipeline
+Push any code change:
+git add .
+git commit -m "Updated app"
+git push
